@@ -16,7 +16,7 @@ function BigOn(arr){
 BigOn('a','b','c')
 
 
-
+//--------------------------//
 // Big O(n^2)
 function BigOnSquare(arr){
     for(let i = 0; i <arr.length; i ++){      // arr.length = n
@@ -28,4 +28,11 @@ function BigOnSquare(arr){
 BigOnSquare('a','b','c')
 
 
-// Big O(Logn)
+// Big O(Log n)
+function targetNumber(n){
+    while(n>1){
+        console.log(n)
+        n = Math.floor(n/2)
+    }
+}
+targetNumber(16)
